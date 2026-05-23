@@ -1,2 +1,16 @@
 # artjeen-store
-A modern web application built with performance, simplicity, and user experience in mind.
+
+
+Welcome to ArtJeen.Store — a curated platform for art supplies and creative tools.
+
+## About
+This website shares recommended art products with affiliate links.
+
+## Products
+- Sketch pens
+- Drawing books
+- Markers
+- Art tools
+
+## Goal
+Helping artists find the best creative tools easily.
